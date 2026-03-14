@@ -1,92 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Creative Web Page</title>
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial, sans-serif;
-}
-
-body{
-height:100vh;
-background:linear-gradient(135deg,#6a11cb,#2575fc);
-display:flex;
-align-items:center;
-justify-content:center;
-color:white;
-text-align:center;
-}
-
-.container{
-background:rgba(255,255,255,0.1);
-backdrop-filter:blur(10px);
-padding:50px;
-border-radius:20px;
-box-shadow:0 10px 30px rgba(0,0,0,0.3);
-animation:fadeIn 2s ease;
-}
-
-h1{
-font-size:48px;
-margin-bottom:10px;
-}
-
-p{
-font-size:18px;
-margin-bottom:30px;
-opacity:0.9;
-}
-
-button{
-padding:12px 25px;
-font-size:16px;
-border:none;
-border-radius:30px;
-background:white;
-color:#2575fc;
-cursor:pointer;
-transition:0.3s;
-}
-
-button:hover{
-transform:scale(1.1);
-background:#f1f1f1;
-}
-
-@keyframes fadeIn{
-from{
-opacity:0;
-transform:translateY(30px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
-
-</style>
+<title>Car Sale</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<div class="container">
-<h1>🚀 My  Website</h1>
-<p>Welcome to my awesome webpage built with HTML & CSS.</p>
-<button onclick="showMessage()">Explore</button>
-</div>
+<header>
+<h1>Super Car Sale</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="cars.html">Cars</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
 
-<script>
-function showMessage(){
-alert("Thanks for visiting my creative website!");
-}
-</script>
+<section class="hero">
+<img src="images/car1.webp" alt="car banner">
+<h2>Find Your Dream Car</h2>
+</section>
+
+<section class="content">
+<h2>Welcome</h2>
+<p>We sell the best luxury and sports cars at affordable prices.</p>
+</section>
+
+<footer>
+<p>© 2026 Car Sale Website</p>
+</footer>
 
 </body>
 </html>
